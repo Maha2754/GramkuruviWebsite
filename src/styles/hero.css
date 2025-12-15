@@ -1,0 +1,194 @@
+/* HERO SECTION FIXED + UNIFORM */
+.hero-section {
+  width: 100%;
+  max-width: 1250px;        /* ✔ uniform width for all laptops */
+  margin: 0 auto;           /* ✔ center always */
+  padding: 130px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  background: #ffffff;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  z-index: 1;
+}
+
+/* Disable old glow (same as your code) */
+.hero-section::before,
+.hero-section::after {
+  display: none;
+}
+
+/* HERO LEFT */
+.hero-left {
+  width: 50%;
+  min-width: 450px; /* ✔ prevent laptop shrinking layout */
+}
+
+.hero-title {
+  font-size: 49px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #3a2e1c;
+}
+
+.hero-title span {
+  background: linear-gradient(90deg, #FFDD44, #F4A900);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero-text {
+  font-size: 18px;
+  color: #5c4b2d;
+  margin-top: 20px;
+  line-height: 1.6;
+  max-width: 520px;
+}
+
+/* HERO BUTTONS */
+.hero-buttons {
+  margin-top: 35px;
+  display: flex;
+  gap: 20px;
+}
+
+/* BUTTONS SAME */
+.btn-primary {
+  padding: 14px 28px;
+  border-radius: 14px;
+  border: none;
+  background-color: #000000;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+.btn-primary:hover {
+  background-color: #FFD138;
+  color: #000000;
+  transform: scale(1.08);
+}
+
+.btn-outline {
+  padding: 14px 28px;
+  border-radius: 14px;
+  border: 2px solid #FFD138;
+  color: #2C2C2C;
+  background: transparent;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.4s ease;
+}
+
+.btn-outline:hover {
+  background: #FFE77A;
+  color: #2C2C2C;
+  transform: scale(1.08);
+  box-shadow: 0 6px 20px rgba(255, 215, 102, 0.35);
+}
+
+/* HERO RIGHT IMAGE */
+.hero-right {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-right img {
+  width: 100%;
+  max-width: 1500px;   /* ✔ your design safe */
+  height: auto;       /* ✔ fix distorted layouts */
+  border-radius: 20px;
+  animation: fly 4s infinite ease-in-out;
+  object-fit: contain; /* ✔ no overflow in small laptops */
+}
+
+/* FLY ANIMATION - SAME */
+@keyframes fly {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0px); }
+}
+
+/* RESPONSIVE */
+/* MOBILE + TABLET RESPONSIVE */
+@media (max-width: 900px) {
+
+  .hero-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 50px 20px;
+    gap: 30px;  /* space between left and right */
+    margin-top : 25px;
+  }
+
+  /* LEFT SIDE */
+  .hero-left {
+    width: 100%;
+    min-width: auto;   /* remove fixed min-width for small screens */
+  }
+
+  .hero-title {
+    font-size: 36px;   /* tablet smaller */
+    line-height: 1.3;
+  }
+
+  .hero-text {
+    font-size: 16px;
+    margin-top: 15px;
+    max-width: 100%;
+  }
+
+  .hero-buttons {
+    flex-direction: column;   /* stack buttons vertically */
+    gap: 16px;
+    margin-top: 25px;
+    align-items: center;
+  }
+
+  .btn-primary, .btn-outline {
+    padding: 12px 24px;
+    font-size: 15px;
+  }
+
+  /* RIGHT SIDE IMAGE */
+  .hero-right {
+    width: 100%;
+    margin-top: 25px;
+  }
+
+  .hero-right img {
+    width: 80%;       /* smaller image for tablet/mobile */
+    max-width: 600px;
+    border-radius: 16px;
+    animation: fly 4s infinite ease-in-out;
+  }
+}
+
+/* EXTRA MOBILE FIX FOR SMALLER PHONES */
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 28px;   /* smaller phone screens */
+  }
+
+  .hero-text {
+    font-size: 14px;
+    margin-top: 12px;
+  }
+
+  .hero-buttons {
+    gap: 12px;
+  }
+
+  .hero-right img {
+    width: 90%;       /* almost full width */
+    max-width: 400px;
+  }
+}

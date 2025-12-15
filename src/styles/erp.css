@@ -1,0 +1,347 @@
+
+.erp-section {
+  width: 100%;
+  max-width: 1250px;   /* same width like home page */
+  margin: 0 auto;      /* center for all screens */
+  background: #fff;
+}
+
+
+/* SECTION 1 WRAPPER */
+.erp-intro {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+   padding: 130px 40px 100px 40px;
+  box-sizing: border-box;
+    flex-wrap: nowrap;
+}
+
+/* LEFT SIDE */
+.erp-left {
+  width: 50%;
+  min-width: 460px;  
+}
+.erp-title {
+  font-size: 48px;
+  font-weight: 800;
+  color: #3a2e1c;
+  line-height: 1.2;
+}
+.erp-title span {
+  background: linear-gradient(90deg, #FFDD44, #F4A900);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.erp-desc {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #5c4b2d;
+  line-height: 1.6;
+  max-width: 500px;
+}
+
+/* RIGHT SIDE IMAGE */
+.erp-right {
+  width: 50%;
+  min-width: 460px;
+  display: flex;
+  justify-content: center;
+}
+
+.erp-right img {
+  width: 90%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 20px;
+  animation: floatImage 4s infinite ease-in-out;
+  object-fit: contain;
+}
+
+/* BUTTON */
+.erp-primary-btn {
+  margin-top: 30px;
+  border: none;
+  background: #000000;
+  color: #ffffff;
+  cursor: pointer;
+  transition: 0.4s;
+}
+.erp-primary-btn:hover {
+  background: #FFD138;
+  color: #000000;
+  transform: scale(1.08);
+}
+
+.erp-btn-outline {
+  border: 2px solid #FFD138;
+  color: #2C2C2C;
+  background: transparent;
+  cursor: pointer;
+  transition: 0.4s ease;
+  margin-left : 20px;
+}
+
+.erp-btn-outline:hover {
+  background: #FFE77A;
+  color: #2C2C2C;
+  transform: scale(1.08);
+  box-shadow: 0 6px 20px rgba(255, 215, 102, 0.35);
+}
+
+.erp-primary-btn,
+.erp-btn-outline {
+    box-sizing: border-box;
+}
+
+.erp-primary-btn,
+.erp-btn-outline {
+    padding: 14px 28px;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 14px;
+    width: max-content; /* or exact px like 160px */
+    height: auto; /* usually not needed */
+    box-sizing: border-box;
+}
+
+
+/* Small Floating Animation */
+@keyframes floatImage {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0px); }
+}
+
+
+.erp-scroll-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 750;
+  margin: 50px 0 25px 0;
+   background: linear-gradient(90deg, #FFDD44, #F4A900);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.erp-scroll-wrapper {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 20px 0 60px 0;
+  background-color: lightgoldenrodyellow;
+   margin-bottom : 30px;
+  border-radius: 20px;
+}
+
+
+/* MAIN HORIZONTAL SCROLL */
+.erp-scroll-container {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+  padding: 10px 20px;
+  flex-wrap: nowrap !important;
+  white-space: nowrap;
+  scrollbar-width: none;
+}
+.erp-scroll-container::-webkit-scrollbar {
+  display: none;
+}
+
+
+/* HIDE SCROLLBAR (FIREFOX) */
+.erp-scroll-container {
+  scrollbar-width: none;
+}
+
+/* HIDE SCROLLBAR (IE/OLD EDGE) */
+.erp-scroll-container {
+  -ms-overflow-style: none;
+}
+
+
+/* CARD STYLE */
+.erp-scroll-card {
+  min-width: 260px;       /* enough width for text */
+  max-width: 280px;       /* optional, keep uniform */
+  flex-shrink: 0;         /* prevent shrinking in scroll */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  box-sizing: border-box;
+  gap: 12px;
+  word-wrap: break-word;  /* allow long text to wrap */
+  padding : 20px;
+  border-radius: 12px;
+  transition: 0.3s;
+
+}
+
+
+
+.erp-scroll-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 8px 25px rgba(0,0,0,0.12);
+  background-color: #fff;
+  border-radius :10px;
+}
+
+/* ICON */
+.erp-icon {
+  font-size: 30px;      /* Before 35px */
+  margin-bottom: 10px;
+}
+
+.erp-scroll-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.erp-scroll-card p {
+  font-size: 15px;
+  color: #5c4b2d;
+  line-height: 1.5;
+
+  white-space: normal;    /* allow multiple lines */
+  overflow: visible;      /* don’t cut text */
+}
+
+
+.erp-scroll-hint {
+  text-align: right;
+  padding: 5px 20px 0 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #b8860b;
+  opacity: 0.8;
+  animation: hintMove 1.2s infinite;
+  cursor: pointer;
+}
+
+@keyframes hintMove {
+  0% { transform: translateX(0px); opacity: 0.6; }
+  50% { transform: translateX(6px); opacity: 1; }
+  100% { transform: translateX(0px); opacity: 0.6; }
+}
+
+
+
+/* ======================= */
+/* MOBILE + TABLET FIX      */
+/* ======================= */
+@media (max-width: 900px) {
+
+    .erp-section{
+        margin-top:30px;
+    }
+
+  /* INTRO SECTION */
+  .erp-intro {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 50px 20px;
+    gap: 30px;
+  }
+
+  .erp-left,
+  .erp-right {
+    width: 100%;
+    min-width: unset;
+  }
+
+  .erp-title {
+    font-size: 36px;
+    line-height: 1.2;
+  }
+
+  .erp-desc {
+    font-size: 16px;
+    max-width: 100%;
+    margin-top: 15px;
+  }
+
+  .erp-primary-btn,
+  .erp-btn-outline {
+    margin-top: 20px;
+    padding: 12px 24px;
+    font-size: 15px;
+  }
+
+  .erp-right img {
+    width: 75%;
+    max-width: 350px;
+  }
+
+  /* HORIZONTAL SCROLL CARDS */
+  .erp-scroll-container {
+    padding: 8px 15px;
+  }
+
+  .erp-scroll-card {
+    min-width: 240px;
+    max-width: 260px;
+    padding: 18px;
+    gap: 10px;
+  }
+
+  .erp-scroll-card h3 {
+    font-size: 17px;
+  }
+
+  .erp-scroll-card p {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .erp-scroll-hint {
+    font-size: 14px;
+    padding-right: 15px;
+  }
+}
+
+/* EXTRA MOBILE FIX FOR SMALL PHONES ≤500px */
+@media (max-width: 500px) {
+
+  .erp-title {
+    font-size: 32px;
+  }
+
+  .erp-right img {
+    width: 85%;
+    max-width: 280px;
+  }
+
+  .erp-scroll-card {
+    min-width: 200px;
+    max-width: 220px;
+    padding: 15px;
+  }
+
+  .erp-scroll-card h3 {
+    font-size: 16px;
+  }
+
+  .erp-scroll-card p {
+    font-size: 13px;
+  }
+}
+
+/* TABLET MEDIUM FIX (901px – 1150px) */
+@media (max-width: 1150px) and (min-width: 901px) {
+  .erp-intro {
+    gap: 30px;
+  }
+
+  .erp-right img {
+    max-width: 400px;
+  }
+}
